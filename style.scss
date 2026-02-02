@@ -1,0 +1,160 @@
+// ================= VARIABLES =================
+$color-primary: #2ecc71;
+$color-primary-dark: #27ae60;
+$color-text: #1f2933;
+$color-gray: #6b7280;
+$color-bg: #f5f7f6;
+
+$font-main: 'Inter', sans-serif;
+
+// ================= RESET =================
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $font-main;
+  color: $color-text;
+  background: white;
+}
+
+// ================= GLOBAL =================
+.container {
+  width: 90%;
+  max-width: 75rem;
+  margin: 0 auto;
+}
+
+// ================= HEADER =================
+.header {
+  background: white;
+  border-bottom: 0.0625rem solid #eee;
+
+  &__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 0;
+  }
+}
+
+.nav {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+
+  a {
+    text-decoration: none;
+    color: $color-text;
+    font-size: 0.95rem;
+  }
+}
+
+// ================= HERO =================
+.hero {
+  padding: 4rem 0;
+  background: $color-bg;
+
+  &__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    flex-wrap: wrap;
+  }
+
+  &__text {
+    flex: 1 1 25rem;
+
+    h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      color: $color-gray;
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  &__image {
+    flex: 1 1 20rem;
+    display: flex;
+    justify-content: center;
+
+    img {
+      width: 100%;
+      max-width: 20rem;
+    }
+  }
+}
+
+// ================= STATS =================
+.stats {
+  padding: 3rem 0;
+
+  &__content {
+    display: flex;
+    justify-content: space-around;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+}
+
+.stat {
+  text-align: center;
+
+  h3 {
+    color: $color-primary;
+    font-size: 2rem;
+  }
+
+  p {
+    color: $color-gray;
+  }
+}
+
+// ================= BUTTONS =================
+.btn {
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 0.5rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+
+  &--primary {
+    background: $color-primary;
+    color: white;
+
+    &:hover {
+      background: $color-primary-dark;
+    }
+  }
+
+  &--outline {
+    background: transparent;
+    border: 0.0625rem solid $color-primary;
+    color: $color-primary;
+  }
+}
+
+// ================= RESPONSIVE =================
+@media (max-width: 48rem) {
+  .hero__content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero__actions {
+    justify-content: center;
+  }
+}
